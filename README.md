@@ -54,5 +54,5 @@ It allows educators and data teams to upload simple CSV files containing student
 - Scikit-learn / ML model for predictions (mock/demo sample provided)  
 - Python 3.10+  
 
-student-dashboard-fresh-git-main-aryah88s-projects.vercel.app
+Visit thie page: https://student-dashboard-fresh-git-main-aryah88s-projects.vercel.app/
 
