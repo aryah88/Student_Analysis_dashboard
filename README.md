@@ -48,11 +48,11 @@ It allows educators and data teams to upload simple CSV files containing student
 - [Recharts](https://recharts.org/) for data visualization  
 - Axios for API communication
 
-- ** To Check frontend visit: student-dashboard-fresh-git-main-aryah88s-projects.vercel.app**
 
 **Backend**  
 - [FastAPI](https://fastapi.tiangolo.com/) for the API  
 - Scikit-learn / ML model for predictions (mock/demo sample provided)  
 - Python 3.10+  
 
+student-dashboard-fresh-git-main-aryah88s-projects.vercel.app
 
