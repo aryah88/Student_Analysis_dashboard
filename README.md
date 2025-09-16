@@ -46,7 +46,9 @@ It allows educators and data teams to upload simple CSV files containing student
 - [React](https://react.dev/)  
 - [Tailwind CSS v4](https://tailwindcss.com/) for styling  
 - [Recharts](https://recharts.org/) for data visualization  
-- Axios for API communication  
+- Axios for API communication
+
+- ** To Check frontend visit: student-dashboard-fresh-git-main-aryah88s-projects.vercel.app**
 
 **Backend**  
 - [FastAPI](https://fastapi.tiangolo.com/) for the API  
