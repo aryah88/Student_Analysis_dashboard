@@ -13,7 +13,8 @@ It allows educators and data teams to upload simple CSV files containing student
 
 - **Upload & Predict**  
   - Upload a CSV file with student metrics (`student_id, name, class, comprehension, attention, focus, retention, engagement_time`).  
-  - Backend model returns predicted assessment scores and persona labels.  
+  - Backend model returns predicted assessment scores and persona labels.
+  - Generates a file as well for faster testing
 
 - **Analytics Dashboard**  
   - Scatter plots: attention vs predicted scores  
